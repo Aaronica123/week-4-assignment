@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>MyShopDB - E-Commerce Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <h1>MyShop<span>DB</span></h1>
+            </div>
+            <nav class="nav">
+                <a href="#" class="nav__link">Products</a>
+                <a href="#" class="nav__link">Orders</a>
+                <a href="#" class="nav__link">Customers</a>
+                <a href="#" class="nav__link">Reviews</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN LAYOUT: CSS GRID -->
+    <main class="main-grid container">
+        
+        <!-- CONTENT AREA -->
+        <section class="content">
+            <h2>Dashboard Overview</h2>
+            <p>Welcome to the MyShopDB admin panel. Manage your e-commerce store with full control over products, orders, and customers.</p>
+
+            <!-- FEATURE CARDS - FLEXBOX -->
+            <div class="cards">
+                <article class="card">
+                    <div class="card__icon">Cart</div>
+                    <h3>Orders</h3>
+                    <p>Track and manage all customer orders in real time.</p>
+                    <a href="#" class="card__link">View Orders</a>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon">Box</div>
+                    <h3>Products</h3>
+                    <p>Add, edit, and categorize products with inventory control.</p>
+                    <a href="#" class="card__link">Manage Products</a>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon">Users</div>
+                    <h3>Customers</h3>
+                    <p>View customer profiles, order history, and reviews.</p>
+                    <a href="#" class="card__link">View Customers</a>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon">Chart</div>
+                    <h3>Analytics</h3>
+                    <p>Monitor sales, top products, and growth metrics.</p>
+                    <a href="#" class="card__link">See Reports</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h3>Quick Stats</h3>
+            <ul class="stats">
+                <li><strong>1,284</strong> Total Orders</li>
+                <li><strong>892</strong> Active Products</li>
+                <li><strong>567</strong> Registered Users</li>
+                <li><strong>4.8</strong> Average Rating</li>
+            </ul>
+
+            <h3>Recent Activity</h3>
+            <ul class="activity">
+                <li><span class="badge badge--new">New</span> Order #1089 placed</li>
+                <li><span class="badge badge--shipped">Shipped</span> Order #1087</li>
+                <li><span class="badge badge--review">Review</span> John left 5 stars</li>
+            </ul>
+        </aside>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>&copy; 2025 MyShopDB. All rights reserved.</p>
+            <div class="footer__links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.nav');
+        menuToggle.addEventListener('click', () => {
+            nav.classList.toggle('nav--open');
+            menuToggle.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
